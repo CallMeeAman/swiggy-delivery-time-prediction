@@ -1,0 +1,7 @@
+numpy
+pandas
+lightgbm
+dvc
+scikit-learn
+mlflow
+joblib
