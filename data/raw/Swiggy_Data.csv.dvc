@@ -1,0 +1,5 @@
+outs:
+- md5: 4918716e52fc57babdcd400dfb3c3f29
+  size: 4508527
+  hash: md5
+  path: Swiggy_Data.csv
