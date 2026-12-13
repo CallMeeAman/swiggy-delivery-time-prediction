@@ -82,6 +82,10 @@ target/
 # Jupyter NB Checkpoints
 .ipynb_checkpoints/
 
+# DVC data
+/data/raw/
+/data/processed/
+
 
 
 # Mac OS-specific storage files
