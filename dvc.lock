@@ -1,0 +1,19 @@
+schema: '2.0'
+stages:
+  data_cleaning:
+    cmd: python src/data/data_cleaning.py
+    deps:
+    - path: data/raw/Swiggy_Data.csv
+      hash: md5
+      md5: 4918716e52fc57babdcd400dfb3c3f29
+      size: 4508527
+    - path: src/data/data_cleaning.py
+      hash: md5
+      md5: abd4fd4c84a8e6fdf97fd3dc4fe270f4
+      size: 536
+    outs:
+    - path: data/processed
+      hash: md5
+      md5: d90d1ea98396571fba40920ccaedc305.dir
+      size: 3851945
+      nfiles: 2
