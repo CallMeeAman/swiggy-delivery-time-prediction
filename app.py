@@ -12,8 +12,9 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 
-API_URL = " https://swiggy-delivery-time-prediction-h17h.onrender.com"
-API_HOME = "http://127.0.0.1:8000/"
+API_URL = "https://swiggy-delivery-time-prediction-h17h.onrender.com/predict"
+
+API_HOME = "https://swiggy-delivery-time-prediction-h17h.onrender.com/"
 
 DATA_PATH = PROJECT_ROOT / "data" / "processed" / "train.csv"
 
