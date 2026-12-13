@@ -26,10 +26,30 @@ stages:
       size: 3081785
     - path: src/models/train_model.py
       hash: md5
-      md5: 52a4dc19593db955717283a91b2b008f
-      size: 1059
+      md5: 75cb83f24ef32e8cfed92a54f518fe97
+      size: 2552
     outs:
     - path: models/lightgbm_pipeline.pkl
       hash: md5
-      md5: eb99dc0be1199f29961603de82944718
-      size: 299410
+      md5: 2be1d7a405f17b20097cf40e65b84f12
+      size: 299426
+  model_evaluation:
+    cmd: python src/models/predict_model.py
+    deps:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 252f3e3935981cdfd3902e1b43bdb830
+      size: 770160
+    - path: models/lightgbm_pipeline.pkl
+      hash: md5
+      md5: 2be1d7a405f17b20097cf40e65b84f12
+      size: 299426
+    - path: src/models/predict_model.py
+      hash: md5
+      md5: fd9b604df71323943299337cb5650513
+      size: 1427
+    outs:
+    - path: reports/predictions.csv
+      hash: md5
+      md5: c6f9f0ea26156a7cd88f2d6309137deb
+      size: 169812

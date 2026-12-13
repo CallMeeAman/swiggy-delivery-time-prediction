@@ -2,14 +2,24 @@ stages:
   data_cleaning:
     cmd: python src/data/data_cleaning.py
     deps:
-    - data/raw/Swiggy_Data.csv
-    - src/data/data_cleaning.py
+      - src/data/data_cleaning.py
+      - data/raw/Swiggy_Data.csv
     outs:
-    - data/processed
+      - data/processed
+
   model_building:
     cmd: python src/models/train_model.py
     deps:
-    - data/processed/train.csv
-    - src/models/train_model.py
+      - src/models/train_model.py
+      - data/processed/train.csv
     outs:
-    - models/lightgbm_pipeline.pkl
+      - models/lightgbm_pipeline.pkl
+
+  model_evaluation:
+    cmd: python src/models/predict_model.py
+    deps:
+      - src/models/predict_model.py
+      - data/processed/test.csv
+      - models/lightgbm_pipeline.pkl
+    outs:
+      - reports/predictions.csv
