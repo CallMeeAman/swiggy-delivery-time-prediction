@@ -17,3 +17,19 @@ stages:
       md5: d90d1ea98396571fba40920ccaedc305.dir
       size: 3851945
       nfiles: 2
+  model_building:
+    cmd: python src/models/train_model.py
+    deps:
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 5a1623322d7153fcd580a7fde820328a
+      size: 3081785
+    - path: src/models/train_model.py
+      hash: md5
+      md5: 52a4dc19593db955717283a91b2b008f
+      size: 1059
+    outs:
+    - path: models/lightgbm_pipeline.pkl
+      hash: md5
+      md5: eb99dc0be1199f29961603de82944718
+      size: 299410
